@@ -29,7 +29,7 @@ public class TimeUtils {
         // System.out.println("Start time: " + startTime);
 
         // Simulate some code execution
-        int[] nums = RandomGenerator.generateIntegerArray(100, 0, 2);
+        // int[] nums = RandomGenerator.generateIntegerArray(100, 0, 2);
 
         long endTime = System.nanoTime();
         // System.out.println("End time: " + endTime);
